@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>product-list</title>
+  </head>
+  <body class="bg-rose-50 text-rose-900 text-[16px] font-normal">
+    <main class="flex justify-center p-[24px] pt-[23px] h-screen mt-[50px]">
+      <section class="mr-[32px]">
+        <h2 class="text-[40px] mb-[33px] font-bold items-start">Desserts</h2>
+        <ul class="grid grid-cols-3 gap-[27px] justify-items-center">
+          <li class="relative">
+            <img
+              class="h-[240px] rounded-[8px] mb-[36px]"
+              src="./public/image-waffle-desktop.jpg"
+            />
+            <p class="text-[14px] text-rose-400">Waffle</p>
+            <h3 class="font-semibold mt-[5px] mb-[3px]">Waffle with Berries</h3>
+            <p class="text-red font-semibold">$6.50</p>
+            <div
+              class="absolute top-[218px] left-11 rounded-[24px] border border-rose-400 h-[44px] w-[159px] bg-white"
+            >
+              <button
+                class="flex justify-between pt-[10px] items-center text-[15px] font-semibold px-[26px]"
+              >
+                <img src="./public/icon-add-to-cart.svg" /><span
+                  >Add to Cart</span
+                >
+              </button>
+            </div>
+          </li>
+          <li class="relative">
+            <img
+              class="h-[240px] rounded-[8px] mb-[36px]"
+              src="./public/image-waffle-desktop.jpg"
+            />
+            <p class="text-[14px] text-rose-400">Waffle</p>
+            <h3 class="font-semibold mt-[5px] mb-[3px]">Waffle with Berries</h3>
+            <p class="text-red font-semibold">$6.50</p>
+            <div
+              class="absolute top-[218px] left-11 rounded-[24px] border border-rose-400 h-[44px] w-[159px] bg-white"
+            >
+              <button
+                class="flex justify-between pt-[10px] items-center text-[15px] font-semibold px-[26px]"
+              >
+                <img src="./public/icon-add-to-cart.svg" /><span
+                  >Add to Cart</span
+                >
+              </button>
+            </div>
+          </li>
+          <li class="relative">
+            <img
+              class="h-[240px] rounded-[8px] mb-[36px]"
+              src="./public/image-waffle-desktop.jpg"
+            />
+            <p class="text-[14px] text-rose-400">Waffle</p>
+            <h3 class="font-semibold mt-[5px] mb-[3px]">Waffle with Berries</h3>
+            <p class="text-red font-semibold">$6.50</p>
+            <div
+              class="absolute top-[218px] left-11 rounded-[24px] border border-rose-400 h-[44px] w-[159px] bg-white"
+            >
+              <button
+                class="flex justify-between pt-[10px] items-center text-[15px] font-semibold px-[26px]"
+              >
+                <img src="./public/icon-add-to-cart.svg" /><span
+                  >Add to Cart</span
+                >
+              </button>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section
+        class="text-[14px] rounded-[12px] bg-white px-[24px] pt-[26px] pb-[22px] ml-[20px] hidden"
+      >
+        <h2 class="text-[24px] text-red font-bold mb-[9px]">
+          Your Cart (<span class="">0</span>)
+        </h2>
+        <div class="flex flex-col justify-center items-center">
+          <img
+            class="mt-[41px] mb-[13px] w-[129.25px]"
+            src="./public/illustration-empty-cart.svg"
+          />
+          <p class="font-semibold text-rose-400 text-center mb-[18px]">
+            Your added items will appear here
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="text-[14px] rounded-[12px] bg-white px-[24px] pt-[26px] pb-[22px] ml-[20px] w-full"
+      >
+        <h2 class="text-[24px] text-red font-bold mb-[9px]">
+          Your Cart (<span>1</span>)
+        </h2>
+        <ul>
+          <li
+            class="pb-[23.2px] pt-[17px] flex justify-between items-center border-b border-rose-100"
+          >
+            <div>
+              <h3 class="font-bold mb-[8px]">Vanilla Bean Crème Brûlée</h3>
+              <p class="text-rose-400">
+                <span class="text-red mr-[14px] font-semibold">1x</span>
+                @
+                <span>$7.00</span>
+                <span>$7.00</span>
+              </p>
+            </div>
+            <button
+              class="border border-rose-300 w-[18px] h-[18px] rounded-full p-[3px]"
+            >
+              <img
+                src="./public/icon-remove-item.svg"
+                alt="Remove Vanilla Bean Crème Brûlée from Cart"
+              />
+            </button>
+          </li>
+        </ul>
+        <p class="">
+          Order Total
+          <span class="">$7.00</span>
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
